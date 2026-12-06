@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+  <head>
+    <title>playground</title>
+    <style>
+      body {
+        text-align: center;
+      }
+      .super {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+      .box {
+        width: 180px;
+        height: 180px;
+        background-color: #9fc5f8;
+        border: 2px solid black;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Welcome!</h1>
+    <div class="super">
+      {% for x in range(num) %} {% if color %}
+      <div class="box" style="background-color: {{ color }};"></div>
+      {% else %}
+      <div class="box" style="background-color: #9fc5f8"></div>
+      {% endif %} {% endfor %}
+    </div>
+  </body>
+</html>
